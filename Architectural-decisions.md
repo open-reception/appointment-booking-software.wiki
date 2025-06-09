@@ -9,7 +9,7 @@ The following decisions were discussed and carefully decided by the team through
 
 ## (IN DISCUSSION) Framework and libraries
 
-* (PENDING) Fullstack-Framework: _SvelteKit_
+* (DONE) Fullstack-Framework: _SvelteKit_
 * (PENDING) UI Components: _Bits UI_
 * (DONE) Database and ORM: _Drizzle_ with _PostgreSQL_ 
 * (PENDING) Validation: _zod_
