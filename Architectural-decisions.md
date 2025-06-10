@@ -10,13 +10,13 @@ The following decisions were discussed and carefully decided by the team through
 ## (IN DISCUSSION) Framework and libraries
 
 * (DONE) Fullstack-Framework: _SvelteKit_
-* (PENDING) UI Components: _Bits UI_
+* (DONE) UI Components: _Bits UI_
 * (DONE) Database and ORM: _Drizzle_ with _PostgreSQL_ 
-* (PENDING) Validation: _zod_
+* (DONE) Validation: _zod_
 * (PENDING) Hashing: Argon2id via _argon2_ (node), _argon2-browser_ (WASM, Browser), _@noble/hashes_ (Pure JS Fallback)
 * (PENDING) Synchronous Encryption for data encryption: AES256 via _crypto_ (node), _Web Crypto API_ (Browser)
 * (PENDING) Asynchronous Encryption for key exchange: Crystal KYBER via _@noble/post-quantum_
 * (PENDING) Shamir's secret sharing: _secrets.js_
 
-* (PROPOSED) Unit testing: _vitest_
-* (PROPOSED) E2E testing: _playwright_
+* (DONE) Unit testing: _vitest_
+* (DONE) E2E testing: _playwright_
