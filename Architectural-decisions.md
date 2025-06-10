@@ -7,7 +7,7 @@ The following decisions were discussed and carefully decided by the team through
 * Runtime will be _nodejs_ (at least 24.1.0)
 * Programming language will be _TypeScript_ (at least 5.8.3)
 
-## (IN DISCUSSION) Framework and libraries
+## (DONE) Framework and libraries
 
 * (DONE) Fullstack-Framework: _SvelteKit_
 * (DONE) UI Components: _Bits UI_
